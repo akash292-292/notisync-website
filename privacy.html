@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NotiSync AI — Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">NS</span>
+        <span>NotiSync</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+      <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container">
+      <article class="doc-card">
+        <div class="pill"><span class="pill-dot"></span><span>100% On-Device Content Processing</span></div>
+        <h1>Privacy Policy for NotiSync AI</h1>
+        <div class="doc-meta">
+          Company: <strong>NotiSync</strong> &bull; Application ID: <code>ai.notisync.app</code> &bull; Updated: December 18, 2026
+        </div>
+
+        <p>
+          NotiSync (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) is built as a privacy-first productivity copilot. This Privacy Policy describes what stays strictly on your device, what lightweight account metadata syncs remotely, and how you can delete your data at any time.
+        </p>
+
+        <h2>1. On-Device Notification &amp; Document Processing</h2>
+        <ul>
+          <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Used strictly to read incoming alerts on your device, group messages by app/sender, extract OTP/bill/delivery radar signals, generate AI digests, and execute user-initiated quick replies via Android <code>RemoteInput</code>.</li>
+          <li><strong>Shared Documents (<code>ACTION_SEND</code>):</strong> PDF, DOCX, and plain-text files shared with NotiSync are read and summarized completely offline on your phone using local extraction and on-device inference.</li>
+          <li><strong>Local Storage Only:</strong> Intercepted notification text, sender names, summaries, and tasks are stored exclusively inside your phone&rsquo;s sandboxed Room SQLite database (<code>android:allowBackup="false"</code>) and processed via MediaPipe Gemma 2B or our built-in local NLP engine. Raw message contents and files are <strong>never</strong> uploaded to cloud LLMs or ad networks.</li>
+        </ul>
+
+        <h2>2. Optional Permissions &amp; Device Controls</h2>
+        <ul>
+          <li><strong>Calendar (<code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code>):</strong> Used only when you ask the AI Command Bar to schedule a meeting or export an action item.</li>
+          <li><strong>Voice Input (<code>RECOGNIZE_SPEECH</code>):</strong> Invokes Android speech recognition only when you tap the microphone icon in the Command Bar.</li>
+          <li><strong>Biometric Vault (<code>USE_BIOMETRIC</code>):</strong> Protects optional lock-on-open vault access locally via Android BiometricPrompt and SHA-hashed PINs.</li>
+        </ul>
+
+        <h2>3. Account &amp; Remote Configuration Data (Supabase)</h2>
+        <p>
+          When you sign in with Google or open the app, NotiSync communicates with <strong>Supabase</strong> strictly for authentication directory management and safe app version gating:
+        </p>
+        <ul>
+          <li><strong>Account Record:</strong> <code>email</code>, <code>display_name</code>, authentication provider, <code>app_version</code>, <code>device_model</code>, and Android device ID (<code>ANDROID_ID</code>).</li>
+          <li><strong>Version &amp; Maintenance Gate:</strong> Startup checks global compatibility flags (<code>min_supported_version</code>, <code>is_app_enabled</code>).</li>
+        </ul>
+
+        <h2>4. Privacy-Preserving Stability Analytics (Aptabase)</h2>
+        <p>
+          NotiSync uses <strong>Aptabase</strong> strictly for anonymized stability and high-level lifecycle metrics (e.g., app launch, digest completion, anonymized crash traces). Aptabase never receives notification bodies, sender names, or document text.
+        </p>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Auto-Pruning:</strong> Configure local storage retention inside <em>Settings</em> (24h, 48h, 72h, 7d, or custom hours).</li>
+          <li><strong>In-App Instant Deletion:</strong> Tap <em>Settings &rarr; Delete Account</em> inside NotiSync to erase your local database/preferences and delete your Supabase account record immediately.</li>
+          <li><strong>Web Request:</strong> You can also request deletion at <a href="delete-account.html">delete-account.html</a> or via <a href="mailto:support@notisync.ai">support@notisync.ai</a>.</li>
+        </ul>
+
+        <h2>6. Contact</h2>
+        <p>
+          Questions or privacy inquiries: <a href="mailto:support@notisync.ai">support@notisync.ai</a>
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>NotiSync</strong> &copy; 2026</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:support@notisync.ai">support@notisync.ai</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NotiSync AI — On-Device AI Notification &amp; Document Copilot for Android</title>
+  <meta name="description" content="NotiSync AI turns cluttered Android notifications, noisy chats, and shared PDFs into private on-device AI summaries, OTP/bill radar alerts, and 1-tap or voice actions." />
+  <meta property="og:title" content="NotiSync AI — On-Device AI Notification &amp; Document Copilot" />
+  <meta property="og:description" content="100% on-device AI digests, OTP/bill radar, in-place replies, voice commands, and offline PDF summaries for Android 8–16." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header id="siteHeader" class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">NS</span>
+        <span>NotiSync</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Capabilities</a>
+        <a href="#screens">Product UX</a>
+        <a href="#architecture">Privacy &amp; Architecture</a>
+        <a href="#comparison">Why NotiSync</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Request Beta / Connect</a>
+      </div>
+
+      <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-controls="siteHeader">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            <span>v1.0.41 Live for Android 8–16 • 100% On-Device AI</span>
+          </div>
+
+          <h1>
+            <span class="gradient-text">Read Less. Act Faster. Keep Every Message Private.</span>
+          </h1>
+
+          <p class="hero-sub">
+            <strong>NotiSync</strong> is your on-device AI Chief of Staff for Android. It groups noisy app notifications into clear summaries, extracts OTPs, bills &amp; deliveries automatically, summarizes shared PDFs offline, and lets you reply or take action without opening 6 different apps.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#screens" class="btn btn-primary">See Live App Screens</a>
+            <a href="mailto:support@notisync.ai?subject=NotiSync%20AI%20%E2%80%94%20Closed%20Beta%20%26%20Inquiry" class="btn btn-secondary">Request Beta / Connect</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-chip">
+              <strong>0 Cloud Uploads</strong>
+              <span>Messages &amp; PDFs stay on-device</span>
+            </div>
+            <div class="metric-chip">
+              <strong>Android 8+ (API 26)</strong>
+              <span>No 12GB-RAM flagship required</span>
+            </div>
+            <div class="metric-chip">
+              <strong>Instant Actions</strong>
+              <span>Voice, RemoteInput &amp; Share Sheet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Simulator -->
+        <div class="phone-shell" aria-label="Interactive NotiSync AI preview">
+          <div class="phone-topbar">
+            <div class="phone-brand">
+              <span class="brand-mark" style="width:26px;height:26px;font-size:0.75rem;border-radius:8px;">NS</span>
+              <span>NotiSync AI</span>
+            </div>
+            <span class="offline-badge">100% Offline</span>
+          </div>
+
+          <div class="demo-tabs" role="tablist">
+            <button type="button" class="demo-tab active" data-demo="digest">AI Digest</button>
+            <button type="button" class="demo-tab" data-demo="radar">Smart Radar</button>
+            <button type="button" class="demo-tab" data-demo="assistant">Ask &amp; Act</button>
+            <button type="button" class="demo-tab" data-demo="docs">Share PDF</button>
+          </div>
+
+          <div id="demoPanel" class="demo-panel"></div>
+          <div id="demoToast" class="demo-toast" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">End-to-End Capabilities</div>
+          <h2>Built for Everyday Notification Chaos</h2>
+          <p>Everything from smart message triage and direct replies to offline document summarization works inside one fast Android experience.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="icon-label">01 • AI SUMMARIES</span>
+            <h3>Thread-Grouped Digests</h3>
+            <p>Groups bursts by sender and app across WhatsApp, Gmail, Teams, and Instagram, translating multilingual alerts into clean English topic summaries — never raw copy-paste dumps.</p>
+          </article>
+
+          <article class="card">
+            <span class="icon-label">02 • SMART RADAR</span>
+            <h3>OTP, Bill &amp; Delivery Strip</h3>
+            <p>Automatically extracts verification codes for 1-tap copy, surfaces credit card / EMI due dates with amounts, and tracks order dispatches right at the top of your dashboard.</p>
+          </article>
+
+          <article class="card">
+            <span class="icon-label">03 • DIRECT MESSAGING</span>
+            <h3>Reply Without Switching Apps</h3>
+            <p>Sends quick replies directly in the background on active notification threads via Android <code>RemoteInput</code>, or deep-links straight to the exact chat or email composer.</p>
+          </article>
+
+          <article class="card">
+            <span class="icon-label">04 • VOICE &amp; ASK/ACT</span>
+            <h3>Hands-Free AI Command Bar</h3>
+            <p>Speak or type to schedule Calendar events, draft emails, send messages, snooze tasks (30m / 2h / Tonight), uninstall apps, or clarify ambiguous contact names interactively.</p>
+          </article>
+
+          <article class="card">
+            <span class="icon-label">05 • SHARE SHEET COPILOT</span>
+            <h3>Offline PDF &amp; DOCX Summarizer</h3>
+            <p>Tap <em>Share &rarr; Summarize with NotiSync AI</em> on any PDF, DOCX, or TXT file in Android to extract and summarize content completely offline using PDFBox and local AI.</p>
+          </article>
+
+          <article class="card">
+            <span class="icon-label">06 • FOCUS CONTROLS</span>
+            <h3>Auto-Resolve &amp; Quiet Mute</h3>
+            <p>Automatically closes pending action items when follow-up alerts cancel or complete them, lets you mute noisy apps per digest, and pushes scheduled briefings on your cadence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Product Walkthrough -->
+    <section id="screens" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Real Product UX (v1.0.41)</div>
+          <h2>Shipped Android Experience &amp; Copilot Workflows</h2>
+          <p>Captured from our live Android build alongside our v1.0.41 Smart Radar, Voice AI, and Offline PDF Copilot screens.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="screen-card">
+            <img src="assets/framed-hub.png" alt="NotiSync AI App-Grouped Inbox screen" class="screen-img" loading="lazy" />
+            <div>
+              <h3>1. App-Grouped Inbox</h3>
+              <p>Collapses noisy app pings into clean grouped feeds with 1-tap expand.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="assets/framed-summary.png" alt="NotiSync AI Notification Summary modal" class="screen-img" loading="lazy" />
+            <div>
+              <h3>2. AI Summary &amp; Launch</h3>
+              <p>Instant contextual digest plus a direct jump to the source thread.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="assets/framed-copilot.png" alt="NotiSync AI Smart Radar, Voice AI, and Share-Sheet PDF summarizer" class="screen-img" loading="lazy" />
+            <div>
+              <h3>3. Radar, Voice &amp; PDF</h3>
+              <p>Live OTP &amp; bill radar, clarifying voice bar, and Share-Sheet PDF triage.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="assets/framed-settings.png" alt="NotiSync AI Offline Gemma 2B privacy settings" class="screen-img" loading="lazy" />
+            <div>
+              <h3>4. 100% Offline AI Vault</h3>
+              <p>Local GPU/NPU Gemma 2B inference running inside the phone sandbox.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Privacy Boundary -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Privacy &amp; Architecture</div>
+          <h2>Your Messages Never Leave Your Phone</h2>
+          <p>NotiSync separates sensitive personal content inside an offline device sandbox from lightweight account management.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="icon-label">LOCAL DEVICE SANDBOX</span>
+            <h3>Room SQLite + On-Device AI</h3>
+            <ul>
+              <li>Runs Google MediaPipe Gemma 2B locally with automatic native SIGSEGV guard.</li>
+              <li>Seamless offline NLP fallback ensures zero crashes on Android 8+ mid-range hardware.</li>
+              <li><code>allowBackup=false</code> blocks OS cloud backups of your notification history.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="icon-label">SECURITY VAULT</span>
+            <h3>Biometric Lock &amp; Full Control</h3>
+            <ul>
+              <li>Google Credential Manager sign-in with optional PIN / Fingerprint lock on open.</li>
+              <li>Configurable retention rules auto-prune old alerts (24h, 48h, 72h, 7d, custom).</li>
+              <li>1-tap Delete Account wipes local database and remote account record.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="icon-label">THIN CONTROL PLANE</span>
+            <h3>Zero PII Telemetry</h3>
+            <ul>
+              <li>Supabase manages optional sign-in directory and remote version safety gates.</li>
+              <li>Aptabase tracks anonymous crash/stability signals with zero message text or senders.</li>
+              <li>Background model downloads resume reliably over HTTP Range requests.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section id="comparison" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Why NotiSync</div>
+          <h2>Works Where Flagship-Locked OS AI &amp; Rule Tools Stop</h2>
+          <p>Built for real-world Android phones without cloud message leaks or per-token subscription bloat.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>NotiSync AI</th>
+                <th>Android 16/17 Native AI</th>
+                <th>Rule Filters / Logs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Device Compatibility</strong></td>
+                <td class="col-highlight">Android 8.0+ (No 12GB RAM gate)</td>
+                <td>Android 16+ / Flagship RAM tiers</td>
+                <td>Broad Android</td>
+              </tr>
+              <tr>
+                <td><strong>Thread Summaries + Action Radar</strong></td>
+                <td class="col-highlight">Multilingual Digests + OTP / Bills / Deliveries</td>
+                <td>Basic notification summary (daily cap)</td>
+                <td>Manual rules or raw logs only</td>
+              </tr>
+              <tr>
+                <td><strong>Voice Mic &amp; Clarifying Commands</strong></td>
+                <td class="col-highlight">Built-in Ask &amp; Act Bar</td>
+                <td>Separate OS assistant</td>
+                <td>Not supported</td>
+              </tr>
+              <tr>
+                <td><strong>Share-to-Summarize PDF / DOCX</strong></td>
+                <td class="col-highlight">100% Offline via Share Sheet</td>
+                <td>Not included</td>
+                <td>Not supported</td>
+              </tr>
+              <tr>
+                <td><strong>Notification Data Privacy</strong></td>
+                <td class="col-highlight">100% On-Device Vault</td>
+                <td>On-device (flagships only)</td>
+                <td>Varies by app</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Pricing</div>
+          <h2>Simple Plans Built on Zero-Cloud-COGS Economics</h2>
+          <p>Free during open/closed beta testing (<code>v1.0.41</code>). Planned Play Store tiers keep everyday triage accessible.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="icon-label">FREE CORE</span>
+            <h3>Starter</h3>
+            <div class="price-value">$0 <span class="price-unit">/ forever</span></div>
+            <ul>
+              <li>Unified app-grouped notification hub</li>
+              <li>Live OTP Copy, Bill &amp; Delivery Radar</li>
+              <li>Per-app Quiet Digest mute &amp; history</li>
+              <li>Offline NLP summaries &amp; file preview</li>
+            </ul>
+          </div>
+
+          <div class="card card-accent">
+            <span class="icon-label">PLANNED PRO TIER</span>
+            <h3>NotiSync Pro</h3>
+            <div class="price-value">$2.99 <span class="price-unit">/ month (planned)</span></div>
+            <ul>
+              <li>Full Gemma 2B on-device deep briefings</li>
+              <li>Hands-free Voice AI &amp; multi-step actions</li>
+              <li>Unlimited offline PDF / DOCX summarization</li>
+              <li>Custom briefing schedules, snooze &amp; vault lock</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="icon-label">CURRENT BETA</span>
+            <h3>Early Access Tester</h3>
+            <div class="price-value">Free <span class="price-unit">during beta</span></div>
+            <ul>
+              <li>Direct APK &amp; Play Closed Testing access</li>
+              <li>All Pro capabilities unlocked for testing</li>
+              <li>Direct feedback channel to the NotiSync team</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Company Updates -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <div class="kicker" style="margin-bottom:4px;">Pre-Seed • Closed Beta &amp; Inquiries</div>
+            <h3>Built for Scale at Zero Server AI Inference Cost</h3>
+            <p>Live prototype running on Android 8–16 (<code>v1.0.41</code>, 42 releases, 6/6 passing CI suites) with 100% on-device processing. Reach out for Closed Beta Play Store access, partnerships, or a live product demo.</p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:support@notisync.ai?subject=NotiSync%20AI%20%E2%80%94%20Beta%20%2F%20Product%20Inquiry" class="btn btn-primary">Contact NotiSync Team</a>
+            <a href="#architecture" class="btn btn-secondary">Review Architecture</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">FAQ</div>
+          <h2>Common Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do my private notifications, bank OTPs, or PDFs leave my phone?</summary>
+            <p>No. Intercepted notifications, extracted OTPs/bills, PDF/DOCX text, and AI summaries remain inside NotiSync's local sandboxed storage (<code>allowBackup=false</code>). Only optional account identity/config checks and anonymous stability events touch Supabase/Aptabase.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does NotiSync work if my phone can't run the large Gemma 2B weights file?</summary>
+            <p>Yes. NotiSync includes a crash-safe local NLP synthesizer fallback alongside MediaPipe Gemma 2B, so Android 8+ devices still receive thread summaries, Smart Radar alerts, voice/text commands, and Share-Sheet file summaries without crashing.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does sending messages without opening other apps work?</summary>
+            <p>When an active or cached notification with Android <code>RemoteInput</code> exists for a contact thread (e.g. WhatsApp, Google Chat, Microsoft Teams, Instagram), NotiSync sends replies directly in the background. For brand-new cold threads without an active notification, NotiSync safely opens a pre-filled composer or deep link.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I delete my account and data?</summary>
+            <p>Open <strong>Settings &rarr; Delete Account</strong> inside the app to clear local storage and your synced account record immediately, or follow the web instructions on our <a href="delete-account.html" style="color:var(--cyan);text-decoration:underline;">Account Deletion page</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>NotiSync AI</strong> &copy; 2026 • On-Device AI Notification &amp; Document Copilot (<code>ai.notisync.app</code>)
+      </div>
+      <div class="footer-links">
+        <a href="#screens">Product UX</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:support@notisync.ai">support@notisync.ai</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

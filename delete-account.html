@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NotiSync AI — Account &amp; Data Deletion</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">NS</span>
+        <span>NotiSync</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+      <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container">
+      <article class="doc-card">
+        <div class="pill"><span class="pill-dot"></span><span>User Data Control</span></div>
+        <h1>Delete Your NotiSync Account &amp; Data</h1>
+        <div class="doc-meta">
+          Application: <strong>NotiSync AI</strong> (<code>ai.notisync.app</code>)
+        </div>
+
+        <h2>Option 1: Delete Immediately Inside the App</h2>
+        <ol style="color:var(--text-secondary);padding-left:20px;display:grid;gap:6px;">
+          <li>Open <strong>NotiSync AI</strong> on your Android phone.</li>
+          <li>Go to <strong>Settings</strong> (top-right gear / profile icon).</li>
+          <li>Scroll to the bottom and tap <strong>Delete Account</strong>.</li>
+        </ol>
+        <p style="margin-top:10px;">
+          This immediately wipes your local Vault PIN, Room SQLite notification/task database, and deletes your synced account record from Supabase.
+        </p>
+
+        <h2>Option 2: Wipe Local Device Data via Uninstall</h2>
+        <p>
+          Uninstalling NotiSync AI permanently removes all locally stored notifications, AI summaries, tasks, and downloaded on-device model files from your Android device.
+        </p>
+
+        <h2>Option 3: Request Remote Account Record Deletion by Email</h2>
+        <p>
+          If you uninstalled the app before tapping <strong>Delete Account</strong> and want your synced Google account metadata (<code>email</code>, <code>display_name</code>, <code>device_id</code>) erased from Supabase, submit this request (processed within 7 business days):
+        </p>
+
+        <form id="deleteRequestForm" class="form-box">
+          <label>
+            Google Account Email Used in NotiSync
+            <input id="accountEmail" type="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            Optional Note
+            <textarea id="accountReason" rows="3" placeholder="Delete my synced Supabase account metadata."></textarea>
+          </label>
+          <div>
+            <button type="submit" class="btn btn-primary btn-sm">Open Deletion Email to support@notisync.ai</button>
+          </div>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>NotiSync</strong> &copy; 2026</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:support@notisync.ai">support@notisync.ai</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
